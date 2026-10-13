@@ -1,5 +1,6 @@
-# Layor Akere - Data Analysis Portfolio
+# Layor Akere | Data Analyst Portfolio
 
+[View My Live Portfolio](https://layorakere.github.io/)
 
 ## About This Portfolio
 
